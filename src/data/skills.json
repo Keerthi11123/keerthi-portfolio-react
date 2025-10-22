@@ -1,0 +1,61 @@
+[
+  {
+    "category": "Programming",
+    "items": [
+      "Python",
+      "C",
+      "SQL",
+      "PL/SQL",
+      "JavaScript",
+      "PHP",
+      "HTML",
+      "CSS"
+    ]
+  },
+  {
+    "category": "Frameworks & ML",
+    "items": [
+      "FastAPI",
+      "Flask",
+      "React.js",
+      "TensorFlow",
+      "Keras",
+      "scikit-learn",
+      "LangChain",
+      "Transformers"
+    ]
+  },
+  {
+    "category": "Data",
+    "items": [
+      "PostgreSQL",
+      "MySQL",
+      "SQLite",
+      "ChromaDB",
+      "FAISS",
+      "Elasticsearch"
+    ]
+  },
+  {
+    "category": "Cloud & DevOps",
+    "items": [
+      "AWS (Lambda,SQS,RDS,S3,IAM,CloudWatch,VPC)",
+      "Render",
+      "Docker",
+      "Kubernetes",
+      "GitHub Actions",
+      "TF Serving"
+    ]
+  },
+  {
+    "category": "Automation",
+    "items": [
+      "Apache Kafka (aiokafka, Confluent)",
+      "SQLAlchemy",
+      "Pydantic",
+      "tf.data API",
+      "Pytest",
+      "Diagnostics"
+    ]
+  }
+]

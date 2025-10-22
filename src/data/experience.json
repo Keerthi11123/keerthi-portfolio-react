@@ -1,0 +1,36 @@
+[
+  {
+    "role": "Diagnostic Technician",
+    "company": "Jabil Inc",
+    "location": "USA",
+    "period": "Jun 2025 \u2013 Present",
+    "stack": "Linux \u00b7 Diagnostics \u00b7 PCB Debug \u00b7 SOPs",
+    "bullets": [
+      "Improved fault isolation efficiency by 20% and first-pass yield by 15% via automated rack diagnostics.",
+      "Reduced test cycle time by 15% by optimizing scripts, ICT fixtures, and workflows while maintaining audit compliance.",
+      "Debugged analog/digital/mixed-signal PCBs using oscilloscopes, boundary-scan tools, and Linux diagnostics."
+    ]
+  },
+  {
+    "role": "Software Engineer Intern",
+    "company": "University of Cincinnati",
+    "location": "Cincinnati, OH",
+    "period": "Jan 2025 \u2013 Apr 2025",
+    "stack": "FastAPI \u00b7 AWS Lambda/SQS \u00b7 SQLAlchemy \u00b7 Pydantic \u00b7 CI/CD",
+    "bullets": [
+      "Built FastAPI microservices to automate ingestion of external lab results; improved EMR integration efficiency by 25%.",
+      "Cut release cycles by 30% using pytest + GitHub Actions for automated CI/CD."
+    ]
+  },
+  {
+    "role": "Full-stack Engineer",
+    "company": "TechSoft Solutions",
+    "location": "Hyderabad, IN",
+    "period": "Jul 2022 \u2013 Jul 2023",
+    "stack": "FastAPI \u00b7 Kafka \u00b7 PostgreSQL \u00b7 Elasticsearch \u00b7 Docker \u00b7 K8s",
+    "bullets": [
+      "Developed JWT-secured APIs and async Kafka pipelines; reduced query latency 40% using Elasticsearch + Postgres.",
+      "Containerized services with Docker and deployed to Kubernetes."
+    ]
+  }
+]

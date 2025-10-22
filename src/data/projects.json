@@ -1,0 +1,49 @@
+[
+  {
+    "title": "NOVARAG \u2014 Ask Any Questions",
+    "summary": "Modular RAG: .NET 8 gateway + FastAPI AI service. JWT auth, EF Core + SQLite, ChromaDB + SentenceTransformers, flan\u2011t5 via LangChain.",
+    "tags": [
+      "RAG",
+      "FastAPI",
+      ".NET",
+      "LangChain",
+      "ChromaDB",
+      "T5"
+    ],
+    "links": {
+      "repo": "",
+      "demo": "",
+      "docs": ""
+    }
+  },
+  {
+    "title": "AI Research Assistant",
+    "summary": "Local privacy-first RAG pipeline for PDFs/websites. Semantic chunking + embeddings with SentenceTransformers + ChromaDB.",
+    "tags": [
+      "RAG",
+      "LLM",
+      "LangChain",
+      "Transformers"
+    ],
+    "links": {
+      "repo": "",
+      "demo": "",
+      "docs": ""
+    }
+  },
+  {
+    "title": "Brain Tumor Detection (MRI)",
+    "summary": "CNN with TensorFlow/Keras for tumor vs non\u2011tumor classification. tf.data pipeline, augmentation, robust metrics.",
+    "tags": [
+      "TensorFlow",
+      "Keras",
+      "CNN",
+      "Healthcare"
+    ],
+    "links": {
+      "repo": "",
+      "demo": "",
+      "docs": ""
+    }
+  }
+]
